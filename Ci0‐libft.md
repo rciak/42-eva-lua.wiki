@@ -18,9 +18,14 @@ The enumeration is just for easier reference when communicating with other human
     int isalpha(int c);
     ```
 
-    *expect an integer and not a char?*
+    *expect an integer and not an unsigned char?*
 
-    The man page gives the answer when taking the following into account:
+    When taking the following into account
     ```
     cat /usr/include/stdio.h | grep -B 2 -A 4 "#define.*EOF"
+    ```
+    the answer is contained in the man page for `isalpha`:
+
+    ```text
+    These  functions  check  whether c, which must have the value of an unsigned char or EOF,
     ```
