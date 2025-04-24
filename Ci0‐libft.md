@@ -29,3 +29,28 @@ The enumeration is just for easier reference when communicating with other human
     ```text
     These  functions  check  whether c, which must have the value of an unsigned char or EOF,
     ```
+    
+    Assumed **Historical background**: Before Unicode started ruling, the original ASCII set (values 0,... 127),
+    using only 7 bits of the 8 ones available in a char variable, used to be complemented in different ways, depending
+    on the laguage in use. To see the effect run the following C Programm in two different Terminal encoding settings,
+    e.g. once in *UTF-8* (Unicode Transformation Format - 8-bit) and once in *IBM862* (Hebrew - one choice of many extended ASCII codes)
+
+    ```C
+    #include <stdio.h>
+
+    int main()
+    {
+      unsigned char c;
+
+      c=0;
+      while (c < 255)
+      {
+        printf("%hhu: %c \n", c, c);    
+        c++;
+      }
+      return 0;
+    }
+    ```
+
+    I assume that `isalpha(128)` (with 128 standing for the first hebrew letter "ALEPH" in the above Hebrew locale) should
+    return 1 / true if systemwide such an old character encoding would be active.
