@@ -8,8 +8,8 @@ The enumeration is just for easier reference when communicating with other human
 
 1. *Why should `libft.h` be included in all `*.c` files although the compiler should work even without doing so?*  
    It is **less error prone**:
-    * When `file.c` gets compiled to `file.o` the compiler will notice a **type mismatch** between prototype and function definition  
-      --> A danger less that the linker will created a *wrongly assembled program* producing undefined behavior.
+    * When `file.c` gets compiled to `file.o` the compiler will notice a **type mismatch** between prototype and function definition.
+      --> A danger less that the linker will create a *wrongly assembled program* producing undefined behavior.
 
 2. *Why do functions like*
 
