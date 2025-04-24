@@ -4,7 +4,23 @@ The subsequent relies on what I believe is true - but there is no guarantee that
 
 # Relevant stuff in Questions and answers (or keywords)
 
-* *Why should `libft.h` be included in all `*.c` files although the compiler should work even without doing so?*  
-  It is **less error prone**:
+The enumeration is just for easier reference when communicating with other human beings.
+
+1. *Why should `libft.h` be included in all `*.c` files although the compiler should work even without doing so?*  
+   It is **less error prone**:
     * When `file.c` gets compiled to `file.o` the compiler will notice a **type mismatch** between prototype and function definition  
       --> A danger less that the linker will created a *wrongly assembled program* producing undefined behavior.
+
+2. *Why do functions like*
+
+    ```C
+    int isalnum(int c);
+    int isalpha(int c);
+    ```
+
+    *expect an integer and not a char?*
+
+    The man page gives the answer when taking the following into account:
+    ```
+    cat /usr/include/stdio.h | grep -B 2 -A 4 "#define.*EOF"
+    ```
