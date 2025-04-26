@@ -57,3 +57,4 @@ The enumeration is just for easier reference when communicating with other human
 
 3. *What is the meaning the flags in `ar -rcs`?*  
 
+    * `nm -s libft.a` prints the symbol table.
