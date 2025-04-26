@@ -54,3 +54,6 @@ The enumeration is just for easier reference when communicating with other human
 
     I assume that `isalpha(128)` (with 128 standing for the first hebrew letter "ALEPH" in the above Hebrew locale) should
     return 1 / true if systemwide such an old character encoding would be active.
+
+3. *What is the meaning the flags in `ar -rcs`?  
+
