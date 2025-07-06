@@ -23,3 +23,6 @@ The enumeration is just for easier reference when communicating
 with other human beings.
 
 1. What is a variadic variable?
+
+2. Why should va_arg be handed over to a function as a pointer even
+  if it does work on our 42 Vienna machines without `&` character?
