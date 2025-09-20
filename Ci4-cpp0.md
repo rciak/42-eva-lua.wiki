@@ -22,9 +22,7 @@ Ask if / which of the following would be of interest:
 The enumeration is just for easier reference when communicating
 with other human beings.
 
-1. What is a `canonical form`?
-
-2. Why should va_arg be handed over to a function as a pointer even
+1. Why should va_arg be handed over to a function as a pointer even
   if it does work on our 42 Vienna machines without `&` character?
 
 # Technical aspect
